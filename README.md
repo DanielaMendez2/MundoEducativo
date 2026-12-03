@@ -1,79 +1,175 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Mundo Educativo
 
-# Getting Started
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+## Descripción del proyecto
 
-## Step 1: Start the Metro Server
+Mundo Educativo es una aplicación móvil desarrollada como proyecto académico colaborativo, orientada a fortalecer el aprendizaje infantil mediante actividades interactivas, lecciones educativas y recursos multimedia.
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+La aplicación integra diferentes materias y herramientas que permiten aprender de una manera dinámica, visual y entretenida, fomentando la creatividad y la participación de los estudiantes.
 
-To start Metro, run the following command from the _root_ of your React Native project:
+Su objetivo es incorporar la tecnología como herramienta de apoyo en el proceso de aprendizaje, ofreciendo un entorno educativo interactivo y de fácil utilización.
+
+## Características principales
+
+- Interfaz móvil interactiva.
+- Organización de contenidos por materias.
+- Lecciones educativas.
+- Actividades y juegos interactivos.
+- Recursos audiovisuales.
+- Pizarra digital para dibujo libre.
+- Actividades para colorear.
+- Integración con Firebase.
+- Navegación entre módulos educativos.
+
+## Interfaces de la aplicación
+
+### Menús y navegación
+
+La aplicación cuenta con diferentes menús que facilitan el acceso a las materias, lecciones y actividades disponibles.
+
+<p align="center">
+  <img src="Capturas/Menu.jpeg" width="30%" alt="Menú principal" />
+  <img src="Capturas/Menu%20secundario%20.jpeg" width="30%" alt="Menú secundario" />
+  <img src="Capturas/menu%20de%20cada%20materia.jpeg" width="30%" alt="Menú de materias" />
+</p>
+
+### Lecciones educativas
+
+Los contenidos educativos se encuentran organizados en diferentes lecciones, utilizando elementos visuales y multimedia para facilitar la comprensión de los temas.
+
+<p align="center">
+  <img src="Capturas/Menu%20de%20lecciones.jpeg" width="30%" alt="Menú de lecciones" />
+  <img src="Capturas/Leccion%20.jpeg" width="30%" alt="Lección educativa" />
+  <img src="Capturas/Leccion%201.jpeg" width="30%" alt="Contenido educativo" />
+</p>
+
+<p align="center">
+  <img src="Capturas/Leccion%202.jpeg" width="30%" alt="Lección 2" />
+  <img src="Capturas/Leccion%202.1.jpeg" width="30%" alt="Contenido de la lección" />
+</p>
+
+### Actividades interactivas
+
+Las actividades permiten reforzar los conocimientos adquiridos durante las lecciones mediante ejercicios y dinámicas de aprendizaje.
+
+<p align="center">
+  <img src="Capturas/Actividad.jpeg" width="30%" alt="Actividad educativa" />
+  <img src="Capturas/Actividad%201.jpeg" width="30%" alt="Actividad 1" />
+  <img src="Capturas/Actividad%202.jpeg" width="30%" alt="Actividad 2" />
+</p>
+
+### Herramientas creativas
+
+La aplicación incorpora herramientas digitales que permiten desarrollar la creatividad mediante actividades de dibujo libre y coloreado.
+
+<p align="center">
+  <img src="Capturas/Pizarra%20de%20dbujo.jpeg" width="45%" alt="Pizarra de dibujo" />
+  <img src="Capturas/Pizarra%20para%20colorear.jpeg" width="45%" alt="Pizarra para colorear" />
+</p>
+
+## Tecnologías utilizadas
+
+| Tecnología | Implementación |
+|---|---|
+| React Native 0.74.1 | Desarrollo de la aplicación móvil |
+| React 18.2.0 | Componentes de interfaz |
+| JavaScript | Programación y funcionalidades |
+| TypeScript | Desarrollo de componentes |
+| Firebase Authentication | Autenticación de usuarios |
+| Cloud Firestore | Gestión de información |
+| React Navigation | Navegación entre pantallas |
+| Android | Plataforma móvil |
+| Git y GitHub | Control de versiones |
+
+## Recursos multimedia
+
+La aplicación integra diferentes recursos para complementar las actividades educativas:
+
+- Imágenes e ilustraciones.
+- Videos educativos.
+- Efectos de sonido.
+- Animaciones.
+- Elementos gráficos interactivos.
+- Herramientas de dibujo y selección de colores.
+
+## Estructura del proyecto
+
+```text
+MundoEducativo/
+├── android/
+├── ios/
+├── assets/
+├── src/
+├── Capturas/
+├── __tests__/
+├── App.tsx
+├── app.json
+├── index.js
+├── package.json
+├── package-lock.json
+├── babel.config.js
+├── metro.config.js
+├── tsconfig.json
+├── .gitignore
+└── README.md
+```
+
+## Instalación y ejecución
+
+El proyecto requiere un entorno de desarrollo compatible con React Native 0.74.1.
+
+### Requisitos
+
+- Node.js 18 o una versión compatible.
+- Java JDK 17.
+- Android Studio.
+- Android SDK.
+- Git.
+- Configuración de Firebase.
+
+### Clonar el repositorio
 
 ```bash
-# using npm
+git clone https://github.com/DanielaMendez2/MundoEducativo.git
+```
+
+### Ingresar a la carpeta del proyecto
+
+```bash
+cd MundoEducativo
+```
+
+### Instalar las dependencias
+
+```bash
+npm ci
+```
+
+### Iniciar Metro
+
+```bash
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Start your Application
+### Ejecutar la aplicación en Android
 
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
-
-### For Android
+Desde una segunda terminal:
 
 ```bash
-# using npm
 npm run android
-
-# OR using Yarn
-yarn android
 ```
 
-### For iOS
+La ejecución requiere una configuración compatible del entorno Android y acceso autorizado a los servicios de Firebase utilizados por la aplicación.
 
-```bash
-# using npm
-npm run ios
+## Contexto académico
 
-# OR using Yarn
-yarn ios
-```
+Mundo Educativo es un proyecto desarrollado de manera colaborativa durante mi formación universitaria en Ingeniería en Sistemas y Redes Informáticas de la Universidad Gerardo Barrios, El Salvador.
 
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
+El proyecto tiene como propósito integrar la tecnología en el aprendizaje infantil mediante herramientas digitales, actividades interactivas y recursos educativos multimedia.
 
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
-
-## Step 3: Modifying your App
-
-Now that you have successfully run the app, let's modify it.
-
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
-
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Este repositorio conserva el historial del proyecto original e incorpora documentación y evidencias visuales de su funcionamiento.
